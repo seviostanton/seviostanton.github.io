@@ -54,7 +54,7 @@
       "studyType": "PhD",
       "startDate": "2024-08-26",
       "endDate": "",
-      "score": "",
+      // "score": "",
       // "courses": ["QM 1, EM 1, Neural Networks"]
     },
     {
@@ -65,7 +65,7 @@
       "studyType": "B.S. (Summa Cum Laude; 4.0)",
       "startDate": "2020-06-01",
       "endDate": "2024-05-14",
-      "score": "4.0, Summa Cum Laude",
+      "score": "4.0, Summa Cum Laude"//,
       // "courses": ["Classical Mechanics, Thermal Physics, Solid State Physics, Intermediate Quantum Mechanics, Astrophysics, Intro Cosmology, Intro Astronomy, Intro Biophysics, Cellular & Molecular Biophysics, Electromagnetics 1 & 2, Physical Chemistry 1,2, and Lab, Biochem 1, 2, & Lab, Advanced Synthesis, Molecular Nerobiology, Cell Biology, Genetics"]
     },
     {
@@ -76,7 +76,7 @@
       "studyType": "A.S. (Summa Cum Laude; 4.0)",
       "startDate": "2018-07-01",
       "endDate": "2021-07-14",
-      "score": "4.0, Summa Cum Laude",
+      "score": "4.0, Summa Cum Laude"//,
       // "courses": [""]
     }
   ],
