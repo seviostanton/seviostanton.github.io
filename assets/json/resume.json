@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Sevio Stanton",
-    "label": "Physics PhD Student",
+    // "label": "Physics PhD Student",
     "image": "",
     "email": "sevio.stanton@colorado.edu",
     // "phone": "(912) 123-4567",
@@ -51,7 +51,7 @@
       "location": "Boulder, Colorado",
       "url": "https://www.colorado.edu/physics/admissions",
       // "area": "High Energy Theory",
-      "studyType": "PhD",
+      "studyType": "Physics PhD",
       "startDate": "2024-08-26",
       "endDate": ""//,
       // "score": "",
