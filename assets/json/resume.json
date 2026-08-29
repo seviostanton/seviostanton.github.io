@@ -6,21 +6,21 @@
     "email": "sevio.stanton@colorado.edu",
     // "phone": "(912) 123-4567",
     "url": "",
-    "summary": "Physics PhD student, DOE CSGF Fellow, and GEM Associate Fellow at University of Colorado Boulder. Boise State University alumnus.",
-    "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
-    },
+    "summary": "Physics PhD student, DOE CSGF Fellow, and GEM Associate Fellow at University of Colorado Boulder. Boise State University & College of Western Idaho alumnus.",
+    // "location": {
+    //   "address": "2712 Broadway St",
+    //   "postalCode": "CA 94115",
+    //   "city": "San Francisco",
+    //   "countryCode": "US",
+    //   "region": "California"
+    // },
     "profiles": [
-      {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
-      }
-    ]
+    //   {
+    //     "network": "Twitter",
+    //     "username": "AlbertEinstein",
+    //     "url": "https://twitter.com/AlbertEinstein"
+    //   }
+    // ]
   },
   "work": [
     {
@@ -55,7 +55,7 @@
       "startDate": "2024-08-26",
       "endDate": "",
       "score": "",
-      "courses": ["QM 1, EM 1, Neural Networks"]
+      // "courses": ["QM 1, EM 1, Neural Networks"]
     },
     {
       "institution": "Boise State University",
@@ -66,7 +66,7 @@
       "startDate": "2020-06-01",
       "endDate": "2024-05-14",
       "score": "4.0, Summa Cum Laude",
-      "courses": ["Classical Mechanics, Thermal Physics, Solid State Physics, Intermediate Quantum Mechanics, Astrophysics, Intro Cosmology, Intro Astronomy, Intro Biophysics, Cellular & Molecular Biophysics, Electromagnetics 1 & 2, Physical Chemistry 1,2, and Lab, Biochem 1, 2, & Lab, Advanced Synthesis, Molecular Nerobiology, Cell Biology, Genetics"]
+      // "courses": ["Classical Mechanics, Thermal Physics, Solid State Physics, Intermediate Quantum Mechanics, Astrophysics, Intro Cosmology, Intro Astronomy, Intro Biophysics, Cellular & Molecular Biophysics, Electromagnetics 1 & 2, Physical Chemistry 1,2, and Lab, Biochem 1, 2, & Lab, Advanced Synthesis, Molecular Nerobiology, Cell Biology, Genetics"]
     },
     {
       "institution": "College of Western Idaho",
@@ -77,7 +77,7 @@
       "startDate": "2018-07-01",
       "endDate": "2021-07-14",
       "score": "4.0, Summa Cum Laude",
-      "courses": [""]
+      // "courses": [""]
     }
   ],
   "awards": [

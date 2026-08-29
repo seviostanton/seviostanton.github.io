@@ -321,8 +321,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Stanton]
+  first_name: [Sevio]
 
   style: apa
   locale: en
@@ -641,12 +641,12 @@ jekyll_get_json:
     json: assets/json/resume.json # it can also be an url
 jsonresume:
   - basics
-  - work
+  # - work
   - education
-  - publications
+  - #publications
   - #projects
   - #volunteer
-  - awards
+  - #awards
   - #certificates
   - #skills
   - #languages
