@@ -20,7 +20,9 @@ news: false #true # includes a list of news items
 selected_papers: false #true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
-Bio: Once upon a time, I did science. BSU Phys/Chem/Bio grad and [Top Ten Scholar](https://www.boisestate.edu/alumni/awards-and-scholarships/top-ten-scholars/sevio/), '24; CU Boulder Physics PhD student, [DOE CSGF Fellow](https://www.krellinst.org/csgf/about-doe-csgf/news-events/2024-incoming-class), [GEM Associate Fellow](https://www.gemfellowship.org/2023-gem-fellows/#a), and [NSF GRFP Awardee](https://www.research.gov/grfp/AwardeeList.do) '24, among other things.
+Bio: 
+<br>
+Once upon a time, I did science. BSU Phys/Chem/Bio grad and [Top Ten Scholar](https://www.boisestate.edu/alumni/awards-and-scholarships/top-ten-scholars/sevio/), '24; CU Boulder Physics PhD student, [DOE CSGF Fellow](https://www.krellinst.org/csgf/about-doe-csgf/news-events/2024-incoming-class), [GEM Associate Fellow](https://www.gemfellowship.org/2023-gem-fellows/#a), and [NSF GRFP Awardee](https://www.research.gov/grfp/AwardeeList.do) '24, among other things.
 <br>
 But... I gave up ^_^
 
