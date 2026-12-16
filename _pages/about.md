@@ -3,7 +3,10 @@ layout: about
 title: about
 permalink: /
 subtitle:  >
-  <p><i>For how might the world sway if I knew just a little bit more of everything.<i><p>
+  <p><i>
+  <!-- For how might the world sway if I knew just a little bit more of everything. -->
+  Does anybody know?
+  <i><p>
 #<a href='#'>Affiliations</a>.
 
 profile:
