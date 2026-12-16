@@ -5,7 +5,7 @@ permalink: /
 subtitle:  >
   <p><i>
   <!-- For how might the world sway if I knew just a little bit more of everything. -->
-  Does anybody know?
+  Does anybody know why?
   <i><p>
 #<a href='#'>Affiliations</a>.
 
